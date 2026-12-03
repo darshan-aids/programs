@@ -108,7 +108,7 @@ Connection status is unknown for all three. No referral ability is assumed.
 ## 5. Changes
 
 - Google Student Researcher 2027 India listing appeared in Freshershunt with a 4 December deadline, but official Google page is currently “Job not found”; status downgraded to NEEDS VERIFICATION / possibly withdrawn.
-- Uplink 2027 application is closed; shortlisted-candidate mentor interaction is listed for 13–16 December at CODS/DAIICT Gandhinagar. Only relevant if already shortlisted.
+- Uplink 2027 application is closed; shortlisted-candidate mentor interaction is listed for 13–15 December at CODS/DAIICT Gandhinagar. Only relevant if already shortlisted.
 - Aalto official 2027 call confirms project publication around 10 December and application dates 7–31 January.
 - Purdue SURF 2027 confirms international J-1 deadline 15 December and $6,500 stipend.
 
