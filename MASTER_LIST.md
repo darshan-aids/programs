@@ -1,7 +1,7 @@
 # OSS / AI / Research Opportunity Master List
 
 **Register version:** v0.5  
-**Retained records:** 236  
+**Retained records:** 238  
 **Purpose:** Zero-deletion master register of OSS, AI/ML research, internships, fellowships, government, student-community, hackathon and adjacent career opportunities.
 
 ## Master Records
@@ -291,3 +291,8 @@
 
 - **4 December 2026 status correction:** Record #234 was previously marked possibly withdrawn after an inconsistent direct-page open. The official Google Careers search result currently displays the live Student Researcher 2027 India / remote-eligible listing and deadline 4 December 2026. Reclassified ACTIVE / DEADLINE TODAY, with direct-page rendering caveat retained. No record deleted.
 - **4 December 2026 count reconciliation:** Numbered records now run 1–236. The header has been reconciled to 236 retained records; no records deleted. This corrects the legacy 220 header and incorporates prior records 221–234 plus today's 235–236.
+
+
+237. Matrice AI — India-remote internship openings (Software Engineer—Go; Full-Stack Engineer—React/Go; ML Engineer—Computer Vision) — official pages posted 12 November 2026 and still marked open until filled on 5 December. Eligibility: currently pursuing or recently completed a relevant degree; no named graduation batch. India applicants explicitly eligible; remote within India. Compensation, duration, weekly hours and application deadline not stated. Go role: Go or another language, APIs, MongoDB, Kafka, Redis, Git; Full-stack: React/Next.js, JavaScript/TypeScript, HTML/CSS, Git; ML: Python, PyTorch, CNNs/vision transformers, model evaluation. Apply through official role pages; embedded Google Forms are the application route. Status: ACTIVE / THIRD-YEAR DEGREE STUDENT POTENTIALLY ELIGIBLE / TERMS-AND-COLLEGE-COMPATIBILITY UNVERIFIED. Official: https://www.matrice.ai/careers
+
+238. Cogniverse Digital Technologies — QA Automation & Software Testing Intern (SWAYAM Plus) — official SWAYAM Plus listing checked 5 December 2026; remote India; ₹10,000/month; 7 months; 30 hours/week; 2 of 2 openings shown; deadline 30 December 2026. Eligibility explicitly says diploma or above, 3rd or 4th year, no prior experience. Skills: Playwright, Cypress, API testing, Selenium, SQL; work includes end-to-end tests, Postman API/schema/load testing, bug reproduction and CI/CD regression integration. Full-time offer possible based on performance. Status: ACTIVE / THIRD-YEAR ELIGIBLE / COLLEGE-COMPATIBILITY GATED BY 30 HOURS/WEEK FOR 7 MONTHS. Official: https://preprod.swayamplus.education.gov.in/internships/0a6cc49b-db65-44ac-bbe8-9e4f3d5e495e?paid=1
