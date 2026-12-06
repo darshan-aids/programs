@@ -1,7 +1,7 @@
 # OSS / AI / Research Opportunity Master List
 
 **Register version:** v0.5  
-**Retained records:** 238  
+**Retained records:** 241  
 **Purpose:** Zero-deletion master register of OSS, AI/ML research, internships, fellowships, government, student-community, hackathon and adjacent career opportunities.
 
 ## Master Records
@@ -296,3 +296,12 @@
 237. Matrice AI — India-remote internship openings (Software Engineer—Go; Full-Stack Engineer—React/Go; ML Engineer—Computer Vision) — official pages posted 12 November 2026 and still marked open until filled on 5 December. Eligibility: currently pursuing or recently completed a relevant degree; no named graduation batch. India applicants explicitly eligible; remote within India. Compensation, duration, weekly hours and application deadline not stated. Go role: Go or another language, APIs, MongoDB, Kafka, Redis, Git; Full-stack: React/Next.js, JavaScript/TypeScript, HTML/CSS, Git; ML: Python, PyTorch, CNNs/vision transformers, model evaluation. Apply through official role pages; embedded Google Forms are the application route. Status: ACTIVE / THIRD-YEAR DEGREE STUDENT POTENTIALLY ELIGIBLE / TERMS-AND-COLLEGE-COMPATIBILITY UNVERIFIED. Official: https://www.matrice.ai/careers
 
 238. Cogniverse Digital Technologies — QA Automation & Software Testing Intern (SWAYAM Plus) — official SWAYAM Plus listing checked 5 December 2026; remote India; ₹10,000/month; 7 months; 30 hours/week; 2 of 2 openings shown; deadline 30 December 2026. Eligibility explicitly says diploma or above, 3rd or 4th year, no prior experience. Skills: Playwright, Cypress, API testing, Selenium, SQL; work includes end-to-end tests, Postman API/schema/load testing, bug reproduction and CI/CD regression integration. Full-time offer possible based on performance. Status: ACTIVE / THIRD-YEAR ELIGIBLE / COLLEGE-COMPATIBILITY GATED BY 30 HOURS/WEEK FOR 7 MONTHS. Official: https://preprod.swayamplus.education.gov.in/internships/0a6cc49b-db65-44ac-bbe8-9e4f3d5e495e?paid=1
+
+
+239. Intromech — Software Development Engineer Intern — one-month remote part-time internship in India; explicitly accepts students in year 1, 2 or 3, so a current third-year 2028 student fits the stated study-year rule; approximately 10 hours/week; ₹5,000/month; basic Next.js expected; deadline 13 December 2026; three openings reported by Unstop. Status: ACTIVE / BATCH-YEAR ELIGIBLE / EMPLOYER TERMS CHECK. Application listing: https://unstop.com/internships/software-development-engineer-internship-intromech-1833853
+
+240. PayPal — Software Engineer Intern, requisition 274923210258 — India university internship; 2028 graduating bachelor's students in Computer Science or related fields; Bengaluru or Chennai, onsite per third-party role snapshot; pay not disclosed; deadline not stated by PayPal; application link resolves to PayPal Eightfold. PayPal's official university page says India summer internships are 12 weeks, for third-year students, hired through campus placements July–December. Status: ACTIVE LISTING / ELIGIBILITY CONFIRMED BY POSTING, APPLICATION WINDOW NEEDS CHECK. Official application: https://paypal.eightfold.ai/careers/apply?pid=274923210258 ; official university information: https://careers.pypl.com/university-hiring/Asia-Pacific/default.aspx
+
+241. Proofpoint — AI Research Intern, Hyderabad, requisition R15075 — posted 4 December 2026; full-time onsite Hyderabad; official Workday page states currently pursuing a degree in AI, Computer Science, Software Engineering or related technical field; agentic AI, LLM orchestration, multi-agent systems, cybersecurity, observability and production reliability; deadline 1 April 2027; pay and duration not disclosed. No graduation batch specified, so 2028 eligibility is not confirmed; ask about internship dates and semester availability. Status: ACTIVE / ELIGIBILITY-AND-DURATION GATED. Official: https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075
+
+- **Status update — #67 ISI Chennai Winter Internship Programme 2026:** applications closed 7 September 2026. The one-month offline December programme is no longer open to new applicants. Retain the record as INACTIVE/EXPIRED; do not count it as a current application opportunity. Official: https://www.isichennai.res.in/WIP
