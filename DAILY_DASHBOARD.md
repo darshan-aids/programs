@@ -1,5 +1,72 @@
 # Daily Opportunity Dashboard
 
+**Current report:** 6 December 2026
+
+## Highest-signal updates
+- **NEW — Intromech Software Development Engineer Intern:** one month, remote India, part-time ~10 hours/week, ₹5,000/month, accepts first/second/third-year college students; deadline 13 December; basic Next.js; three openings listed. This fits the current third-year/2028 profile and is college-compatible. Apply through Unstop: https://unstop.com/internships/software-development-engineer-internship-intromech-1833853
+- **NEW — PayPal Software Engineer Intern, requisition 274923210258:** 2028 graduating bachelor's students in CS/related fields; Bengaluru or Chennai; official PayPal Eightfold application route resolves. Stipend not disclosed and no deadline stated. Third-party posting says onsite; PayPal's official university page says summer internship 12 weeks, third-year students, hired through campus placements July–December. Check the official form promptly. Apply: https://paypal.eightfold.ai/careers/apply?pid=274923210258 ; official university info: https://careers.pypl.com/university-hiring/Asia-Pacific/default.aspx
+- **NEW / ELIGIBILITY-GATED — Proofpoint AI Research Intern (R15075):** Hyderabad, full-time onsite; posted 4 Dec; official deadline 1 Apr 2027; current degree in AI/CS/Software Engineering or related field; agentic AI, multi-agent systems, LLM orchestration and cybersecurity. Batch, stipend and duration are not stated. India applicants can apply to the India role; 2028/semester compatibility needs confirmation. Official: https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075
+- **CHANGED — ISI Chennai Winter Internship 2026 (#67):** programme is in December but applications closed 7 September 2026. Retain as historical/expired; not a live opportunity. https://www.isichennai.res.in/WIP
+- **Microsoft Applied Sciences Intern (job 200041777):** aggregator shows a recent India posting, but the official application page could not be confidently matched to the same requisition and exact current open status/degree requirements are unclear. NEEDS VERIFICATION; not counted active.
+- **Google Student Researcher 2027 (#234):** deadline 4 December passed; remains INACTIVE/EXPIRED.
+- **InternDoor (#235):** still tracked; deadline 8 December, explicit 2028 batch, ₹30,000/month, remote India, 3 months full-time (~40 hours/week). Only pursue if schedule feasible. https://interndoor.com/careers
+- **Ziro FDE @ Campus (#231):** deadline 6 December, explicit 2028 batch, remote India, 10–12 hours/week, up to ₹5,000/month goal-based. Check no fees and duties; deadline is today. https://ziro.digital/jobs/p/ziro-fde-campus-december-intake-0c6a9d
+
+## Programs / research
+- **Aalto AScI 2027:** official application window 7–31 January 2027; positions expected 10 December; 50+ projects, 12 weeks full-time onsite in Finland, €2,000+/month. Open worldwide to bachelor's/master's students; remote employment unavailable. https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme
+- **MBZUAI MGRIP 2027:** opens 1 January, closes 28 February. Penultimate-year STEM students expecting to finish after September 2027; minimum CGPA 3.5/4 equivalent and English proof/waiver. Project options include secure OS agents and attacking/defending LLM agents. https://mbzuai.ac.ae/academics/pathway-programs/mbzuai-global-research-internship-program
+- **Amgen Scholars Asia — IIIT Hyderabad:** application deadline 1 February 2027; references 6 February; programme 7 June–5 August. Ten undergraduate scholars; review completed-year, mathematics course, return-to-study, PhD interest and full-time criteria. https://amgenscholars.iiit.ac.in/apply.html
+- **Purdue SURF:** international J-1 deadline 15 December 2026; $6,500 stipend; full-time onsite US summer. https://engineering.purdue.edu/Engr/Research/EURO/SURF
+- **SWoC Season 7:** registration through 31 December, but user has paused OSS/GSoC/LFX. Keep as record only; no task assigned.
+
+## Network map
+1. **Priyanka Nayak — Global Talent Partner / university recruitment, PayPal (SOON).** Public profile: https://in.linkedin.com/in/priyanka2012. Signal: public profile identifies university recruitment specialization; PayPal's official India university page states summer interns are third-year students and hiring occurs through campus placements July–December. Relationship angle: read her published early-career hiring advice and ask one concise question about how India university internship selection works. Do not ask for a referral without an open requisition fit. Connection status unknown.
+2. **Proofpoint AI Research team — no named hiring manager verified (NOW).** Do not guess a person. Apply through the official Workday requisition; if a named team contact is found later, add them only with direct evidence.
+
+## GitHub / hiring sources
+- No new GitHub-origin internship pathway with explicit India/2028 eligibility verified today.
+- December Hacker News Who Is Hiring thread checked; no suitable student internship found in the small worldwide-remote subset. Most roles are senior/full-time. https://news.ycombinator.com/item?id=50716606
+- YC India jobs board reviewed; surfaced mostly full-time or experienced roles, not a verified 2028 internship. https://www.ycombinator.com/jobs/role/all/india
+- Telegram public indexing is partial; no claim of complete message coverage across all 13 channels.
+
+## Deadlines within 30 days
+- **6 Dec:** Ziro FDE @ Campus (today; already tracked).
+- **8 Dec:** InternDoor Software Engineer Intern (already tracked; 2028 eligible, full-time).
+- **13 Dec:** Intromech Software Development Engineer Intern (new; part-time 10 hours/week).
+- **15 Dec:** Purdue SURF international/J-1.
+- **19 Dec:** BuildUForward SDE internship listing says 2026/2027 batch only; not eligible for 2028.
+- **30 Dec:** Cogniverse QA internship, 3rd/4th year, remote India, ₹10,000/month, 30 hours/week for seven months; college-fit concern.
+- **31 Dec:** SWoC registration (not pursued).
+
+## Needs verification / scam-risk
+- **Vortizo AI Data Analytics Intern:** Unstop listing claims remote India, six months, ₹35,000/month and deadline 12 December, but employer identity/careers page and batch-specific criteria not independently established. Do not count as confirmed.
+- **ARDEM Software Tech Intern:** third-party listing claims 2026/2028 batch, ₹20,000/month, remote, rotating evening/night shifts; no official employer careers page independently verified. Confirm role, hours, shift policy and terms through ARDEM's official domain before sharing documents.
+- **GeminiSoft Software Engineer Intern:** third-party listing claims 2028 batch and ₹20,000/month; verify on company-owned careers/contact route before treating as active.
+- **ISI Chennai:** expired application, no accommodation, offline December placement; no new application possible.
+- **Microsoft Applied Sciences:** current listing needs matching official requisition validation.
+- Do not pay for training, registration, assessments or a job offer.
+
+## Today's action plan
+1. **PayPal:** check the official application form for active submission and submit if the 2028 batch/degree and location match; the role is on-site in Bengaluru/Chennai per listing.
+2. **Intromech:** apply by 13 December if Next.js basics and 10 hours/week fit; this is the best college-compatible role today.
+3. **Proofpoint:** assess Hyderabad onsite feasibility and ask about internship duration, batch/year acceptance and semester commitment before applying.
+4. **DSA:** remain the main daily priority. No GSoC/LFX/OSS tasks.
+
+## Accountability
+Yesterday's task completion is not recorded. Small recovery target: one focused DSA session, two problems and a short error review.
+
+## Continuity
+- Master register now contains 241 numbered records (#239 Intromech, #240 PayPal, #241 Proofpoint).
+- #67 ISI Chennai Winter Internship 2026 is retained but marked INACTIVE/EXPIRED.
+- #234 Google Student Researcher remains INACTIVE/EXPIRED.
+- No existing records deleted. GSoC/LFX remain paused.
+
+---
+
+## Previous dashboard snapshot (preserved)
+
+# Daily Opportunity Dashboard
+
 **Current report:** 5 December 2026
 
 ## Highest-signal updates
