@@ -1,5 +1,78 @@
 # Daily Opportunity Dashboard
 
+**Current report:** 7 December 2026
+
+## 1) NEW PROGRAMS / OSS / RESEARCH
+- No genuinely new India-based programme was verified today. SWoC Season 7 remains tracked; projects are officially announced **15 Dec 2026**, registration closes **31 Dec 2026**, programme runs **1 Jan–30 Mar 2027**. User's OSS/GSoC/LFX work remains paused, so no contribution task assigned. https://www.swoc.in/
+- MBZUAI MGRIP 2027 remains a strong research match (including an LLM-agent attack/defence project), but it requires a four-week Abu Dhabi residency. It advertises accommodation, health insurance, visa, airfares, transfers and a stipend; despite funding, this is not included in today's India-only action shortlist because the user has said international travel is not currently practical. Keep watch-only. Eligibility: penultimate-year STEM student, expected completion after Sep 2027, CGPA ≥3.5/4 equivalent and English proof; opens 1 Jan, closes 28 Feb 2027. https://mbzuai.ac.ae/academics/pathway-programs/mbzuai-global-research-internship-program
+- Aalto AScI 2027 positions expected **10 Dec**; applications **7–31 Jan 2027**, 12 weeks onsite in Finland. No travel/visa funding was verified on the application page, so do not recommend spending money or applying under the current constraint. https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme
+
+## 2) NEW 2028 JOBS & INTERNSHIPS
+- **NEW — Elip AI, Software Engineer Intern (6 months, PPO):** explicitly accepts India-based students graduating 2026–2030, all branches; ₹75,000/month; six months; Gurugram preferred onsite, India-remote may be arranged for special cases; on-site living expenses covered under company policy. Strongest match today: LLM agents/tool use, retrieval/ranking, semantic search, LLM evals, Python/PostgreSQL/SQL/ML/Docker. Weekly hours and start date not specified; six-month duration may conflict with college. **Apply only via** https://dashboard.tryelip.ai/jobs/PsnWr ; full YC role details: https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity
+- **CHANGED / CONFIRMED — PayPal Software Engineer Intern:** official Workday listing R0138921 explicitly says 2028 bachelor's graduation in CS or related field; Bengaluru or Chennai; full-time internship; hybrid model. Pay and deadline not disclosed. This supersedes the older tracked application reference 274923210258; keep the old record for history, use current official link: https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921
+- Intromech remains unchanged from yesterday: 1 month, India-remote, ~10 hours/week, ₹5,000/month, third-year accepted, basic Next.js, deadline 13 Dec. Do not duplicate. https://unstop.com/internships/software-development-engineer-internship-intromech-1833853
+
+## 3) NETWORK MAP — best relationship actions
+1. **NOW — Gaurav Luhariwala, CEO & Founder, Elip AI.** Public YC founder profile: https://www.ycombinator.com/founders/gaurav-luhariwala ; LinkedIn: https://www.linkedin.com/in/gauravluhariwala. Signal: active six-month ₹75k/month internship, explicit 2026–2030 India eligibility, with founder-led technical work. Angle: after applying, send one concise note referencing AgentGuard/LLM tool-use and ask what evaluation approach Elip uses to judge retrieval/ranking quality. Apply first; no referral ask (the role says applications are reviewed directly and referrals are not needed). Connection status unknown.
+2. **SOON — Sanjana Sipani, University Recruitment APAC Region Head, PayPal.** Already tracked in yesterday's dashboard; no new hiring change to justify repeating outreach today. Keep existing relationship task: ask about 2028 India campus-internship timelines, not a referral. Connection status unknown. Profile: https://in.linkedin.com/in/sanjana-sipani9
+3. **LONG-TERM — SWoC Season 7 project mentors (individual mentor identities not yet published).** Projects are announced 15 Dec; this is a future contributor/maintainer relationship route, but it conflicts with the current DSA-first/OSS-pause decision. Do not contact anyone yet; revisit only if the user resumes OSS. Programme: https://www.swoc.in/
+
+## 4) COMING SOON
+- **10 Dec (approx., confirmed as approximate by Aalto):** AScI project list release. International onsite only; watch, no spending action.
+- **15 Dec:** SWoC project list announcement. Watch only while OSS is paused.
+- **1 Jan 2027:** MBZUAI MGRIP opens. Fully funded travel support is advertised, but international travel is currently outside the user's plan; watch-only.
+- **1–31 Jan 2027:** Aalto applications. Prepare transcript, one-page motivation letter, CV and professor recommendation only if travel feasibility changes; otherwise skip.
+- **1 Feb 2027:** Amgen Scholars Asia at IIIT Hyderabad deadline; India-based, but assess host-specific research/PhD-intent and full-time summer attendance criteria. https://amgenscholars.iiit.ac.in/apply.html
+
+## 5) CHANGES
+- **PayPal #240:** official current requisition R0138921 found; explicitly confirms 2028 bachelor's graduation and Chennai/Bengaluru locations. Legacy requisition 274923210258 retained as prior reference, not deleted.
+- **Elip AI #242:** new active YC listing, explicitly eligible for India-based 2028 students and highly aligned with LLM/backend work.
+- No verified changes to Intromech or Proofpoint R15075.
+
+## 6) DEADLINES WITHIN 30 DAYS
+- **8 Dec:** InternDoor, already tracked; 2028 eligible but 3 months full-time (40 h/week) and remote India. Apply only if the full-time schedule is genuinely possible: https://interndoor.com/careers
+- **13 Dec:** Intromech, already tracked; part-time ~10 h/week and ₹5,000/month.
+- **15 Dec:** Purdue SURF international/J-1 deadline; excluded from action list due international travel constraint.
+- **30 Dec:** Cogniverse QA internship, already tracked; 30 h/week for 7 months, college-fit concern.
+- **31 Dec:** SWoC registration; currently paused.
+- **1 Jan 2027:** MBZUAI MGRIP opens (not a deadline).
+
+## 7) HIGH-RELEVANCE ACTIVE OPPORTUNITIES
+1. Elip AI — best technical fit and compensation, but six-month duration and remote-by-exception require written confirmation.
+2. PayPal — strongest large-company 2028 eligibility confirmation; Chennai location is directly relevant, but full-time/hybrid and campus route need checking.
+3. Intromech — most college-compatible current role by hours, but lower stipend and web-stack rather than AI/ML.
+4. Proofpoint AI Research Intern R15075 — excellent agentic-AI/cybersecurity fit, Hyderabad onsite, full-time; 2028 batch, duration and semester compatibility are not stated. Deadline 1 Apr 2027. https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Hyderabad-India/AI-Research-Intern_R15075
+
+## 8) GITHUB RELATIONSHIP / HIRING LEADS
+- GitHub issue search for recent "intern/hiring" terms produced no verifiable India/2028 student opening or contributor-to-intern pathway. Results were mostly unrelated tracker issues and automation noise. No cold issue comments recommended.
+- No new GitHub-origin hiring lead to add today. Public Telegram indexing across the 13 requested channels is partial; absence of indexed posts is not proof that no post exists.
+
+## 9) NEEDS VERIFICATION / SCAM-RISK POSTS
+- SimViz Labs, Multiplyy, QuikKonnect and ARDEM listings appeared on aggregators with 2028 eligibility/stipends, but this pass did not establish matching official role pages and complete terms for all of them. Do not count them as confirmed; verify directly with employer before sending documents.
+- GeminiSoft's own careers page lists Software Engineer Intern, Bangalore/Remote, but says "fresher/final year" and does **not** explicitly name 2028; aggregator's ₹20k/month/2028 claims are not enough to establish eligibility. Treat as eligibility-gated, not a confirmed 2028 opening. https://geminisoft.in/careers/software-engineer-intern
+- Never pay registration, training, assessment, interview or placement fees.
+
+## 10) TODAY'S ACTION PLAN
+1. **Elip:** review the role and submit via its direct application form only if you can realistically handle a six-month commitment; ask about weekly hours, expected start date, and whether remote-from-India can be approved for the full term.
+2. **PayPal:** open official R0138921; confirm application still accepts submissions and whether application is via campus or direct Workday. Use Chennai as preferred location.
+3. **Intromech:** prepare a small Next.js project/demo and apply before 13 Dec if 10 hours/week fits.
+4. Keep DSA as the main study priority; do not add GSoC/LFX/extra OSS work.
+
+## 11) ACCOUNTABILITY CHECK
+Yesterday's completion status is not recorded. Recovery task today: one 45-minute DSA block, solve one problem independently, then write a 5-line mistake review. Mark it complete only after doing it.
+
+## Continuity
+- Master register now contains 242 numbered records; #242 is Elip AI. No records deleted.
+- #240 PayPal retained with current official requisition update; old reference preserved.
+- User's current financial constraint applied: prioritize India-based/India-remote options; no unfunded international relocation recommended.
+- GSoC/LFX remain paused; DSA remains primary.
+
+---
+
+## Previous dashboard snapshot (preserved)
+
+# Daily Opportunity Dashboard
+
 **Current report:** 6 December 2026
 
 ## Highest-signal updates
