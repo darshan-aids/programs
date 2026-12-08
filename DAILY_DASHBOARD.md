@@ -59,7 +59,7 @@ Yesterday's DSA completion remains unrecorded. Recovery target: one 45-minute se
 
 ## Continuity
 - Previous dashboard preserved below; no old report removed.
-- Master register updated with new records #235–#238; no records deleted.
+- Master register updated with new records #243–#246; no records deleted. Numbering resumes after #242 already referenced in the prior dashboard; the underlying master file's count/header still needs a separate reconciliation.
 - User's financial constraint applied: no unfunded international travel; domestic onsite roles are flagged for actual relocation cost rather than assumed affordable.
 - Existing Elip/PayPal/Intromech records were not duplicated.
 
