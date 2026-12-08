@@ -1,5 +1,72 @@
 # Daily Opportunity Dashboard
 
+**Current report:** 8 December 2026
+
+## 1) NEW PROGRAMS / OSS / RESEARCH
+- No new India-based OSS/research programme with a verified open application was found today. The current strategy remains DSA-first; no GSoC/LFX/SWoC contribution workload assigned.
+- **VSSC internship INT 09 — COMING SOON:** official portal lists the next internship slot as 1 May–31 July 2027, applications 15 February–15 March 2027. This is an India-based pipeline option. The official portal's page currently labels the Nov 2026–Jan 2027 slot closed; detailed discipline/semester eligibility and stipend need checking in the instructions before applying. https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp
+
+## 2) NEW 2028 JOBS & INTERNSHIPS
+- **NEW / ELIGIBILITY-GATED — Digital India BHASHINI Division (MeitY/DIC), Emerging Technologies Internships:** 30 total positions across domains, including 15 in AI/ML, software, cloud, MLOps/DevOps, data analytics, OCR and speech; ₹20,000/month; minimum 2 months, extendable to 3; Delhi-NCR/Noida in person; deadline **15 December 2026**. Eligibility: Indian student at recognised Indian university; either 60% in most recently completed degree OR at least two years completed in current degree. Technical domains specify CS/CSE/IT/electronics/electrical or equivalent; AI & DS may be treated as related/equivalent but is not explicitly named, so confirm. Institution must forward/sponsor application. This is not remote; stipend/accommodation support for relocation is not stated. Do not spend money travelling or relocating unless the institution/employer confirms practical support. Official notice: https://www.meity.gov.in/static/uploads/2026/12/f980521198411c4ff3852a01e6ab95f5.pdf ; official application link published by BHASHINI: https://forms.gle/Q9QweJZBThuS4wBn7
+- **NEW / ELIGIBILITY-GATED — Labcorp, Intern – Software Development Associate (2638444):** Mumbai, onsite, 40 hours/week, 15 February–13 August 2027, approx. 6 months, paid (aggregator estimate ₹20k–25k/month; official page says paid but does not state amount), deadline **11 December 2026**. Minimum: currently pursuing Bachelor's in Technology; Java/Spring Boot, cloud-native services, SQL, Git, web basics; AI/ML/NLP evaluation exposure. No graduating batch explicitly stated, so 2028 eligibility is not confirmed. Full-time six-month commitment may clash with college. Official application: https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Intern---Software-Development-Associate_2638444
+- **ELIGIBILITY-GATED — Dow, IS Campus Internship 2027 (R2070314):** Navi Mumbai, onsite, first half of 2027; deadline 17 December 2026. Official listing says applicants must be in final year of graduation and pursuing a related technical bachelor's degree. A 2028 graduate in third year should not assume eligibility; treat as likely not eligible unless Dow confirms the academic-year interpretation. No stipend disclosed. Official: https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Navi-Mumbai-IND/IS-Campus-Internship-2027_R2070314
+- **NOT QUALIFIED AS 2028 CONFIRMED — Labcorp and Dow:** both retained as eligibility-gated records, not counted as confirmed 2028 openings.
+- Existing tracked opportunities (Elip AI, PayPal, Intromech, Proofpoint, etc.) had no verified material change in this pass; not repeated as new.
+
+## 3) NETWORK MAP — 2–5 people
+- No new person met the evidence threshold today without repeating yesterday's Elip/PayPal leads. The BHASHINI programme is a real new signal, but a named technical hiring contact with a credible public role was not verified. Do not manufacture a networking target. Existing Elip founder lead remains the only NOW outreach from yesterday; no follow-up is due today.
+
+## 4) COMING SOON
+- **VSSC INT 09:** 15 Feb–15 Mar 2027 application window; May–July 2027 slot. Check discipline rules and academic-year eligibility in January; prepare CV, transcript and institutional approval only after confirming B.Tech AI & DS is accepted.
+- **Amgen Scholars Asia / IIIT Hyderabad:** 1 Feb 2027 deadline, already tracked; India-based, funded travel/accommodation/food and ₹1.72 lakh stipend. Confirm full-time 8-week attendance and PhD/research-intent requirements before preparing.
+- **GSoC 2027:** official general cycle places mentoring-organisation applications in January, accepted orgs in February, contributor discussions in March and contributor applications around March. Dates are not yet confirmed for 2027. User has paused OSS to focus on DSA, so monitor only; no contribution plan until user resumes it. https://developers.google.com/open-source/gsoc/timeline
+
+## 5) CHANGES
+- **BHASHINI:** new December 2026 internship announcement verified against MeitY's official PDF and BHASHINI's public application announcement. ₹20,000/month, 15 Dec deadline, institution forwarding required; Noida in-person.
+- **VSSC:** official portal confirms the next internship slot and application window; previous slot marked closed.
+- No verified changes to PayPal, Elip AI, Intromech or Proofpoint.
+
+## 6) DEADLINES WITHIN 30 DAYS
+- **11 Dec — Labcorp:** apply only if the full-time six-month commitment is practical; 2028 batch not explicitly confirmed.
+- **15 Dec — BHASHINI:** AI/ML/technology fit, ₹20,000/month; Noida onsite, institutional sponsorship, no accommodation funding stated.
+- **17 Dec — Dow:** final-year requirement makes 2028 eligibility doubtful; do not prioritise without confirmation.
+- **30 Dec — Cogniverse:** already tracked; 30 hours/week for seven months, high college-compatibility risk.
+- **31 Dec — SWoC:** already tracked; OSS remains paused.
+
+## 7) HIGH-RELEVANCE ACTIVE OPPORTUNITIES
+1. **BHASHINI Emerging Technologies:** strongest new India-based AI/ML/public-sector match; proceed only if the institution can sponsor and Noida logistics are affordable/covered. The 2-years-completed route appears compatible with third year, but AI & DS degree equivalence needs confirmation.
+2. **Elip AI:** previously identified; strongest technical fit/compensation, but six-month commitment and remote-by-exception must be resolved.
+3. **PayPal R0138921:** explicitly 2028 and Chennai/Bengaluru; full-time/hybrid and application route must be checked.
+4. **Intromech:** part-time 10 hours/week, ₹5,000/month, deadline 13 Dec; college-compatible, but lower technical relevance.
+
+## 8) GITHUB RELATIONSHIP / HIRING LEADS
+- No new public GitHub hiring post or contributor-to-intern pathway with explicit India/2028 eligibility was verified today. GitHub search did not produce a credible new lead; no cold comments recommended.
+
+## 9) NEEDS VERIFICATION / SCAM-RISK POSTS
+- **BHASHINI degree equivalence:** AI & DS is not literally named in the technical qualification list; confirm with the official programme/institution before relying on eligibility.
+- **BHASHINI logistics:** Noida onsite; accommodation, travel reimbursement and start date are not stated in the notice reviewed. ₹20,000/month should not be assumed to cover relocation.
+- **Labcorp stipend:** official listing says paid but gives no amount; ₹20k–25k/month is aggregator-reported only. Graduation year not specified.
+- **Dow:** final-year condition likely excludes a 2028 graduate currently in third year; treat as gated.
+- Telegram public channel pages were only partially indexable in this run. One channel's surfaced page was checked, but this is not evidence that all 13 channels were exhaustively scanned. No Telegram-only claim counted as confirmed without employer verification.
+
+## 10) TODAY'S ACTION PLAN
+1. Check whether your college can forward/sponsor the BHASHINI application and whether the Noida stay can be arranged without an unaffordable out-of-pocket cost. If not, skip; do not borrow or pay an agent.
+2. Review Labcorp only if six months full-time from February to August 2027 is academically possible; ask HR to confirm 2028 batch eligibility and stipend before investing time.
+3. Keep DSA as the primary study block. No extra OSS tasks today.
+
+## 11) ACCOUNTABILITY CHECK
+Yesterday's DSA completion remains unrecorded. Recovery target: one 45-minute session, one independently solved problem, and a five-line mistake review. No need to catch up on multiple days at once.
+
+## Continuity
+- Previous dashboard preserved below; no old report removed.
+- Master register updated with new records #235–#238; no records deleted.
+- User's financial constraint applied: no unfunded international travel; domestic onsite roles are flagged for actual relocation cost rather than assumed affordable.
+- Existing Elip/PayPal/Intromech records were not duplicated.
+
+---
+
+# Daily Opportunity Dashboard
+
 **Current report:** 7 December 2026
 
 ## 1) NEW PROGRAMS / OSS / RESEARCH
