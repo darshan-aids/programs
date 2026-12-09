@@ -1,5 +1,70 @@
 # Daily Opportunity Dashboard
 
+**Current report:** 9 December 2026
+
+## 1) NEW PROGRAMS / OSS / RESEARCH
+- No new India-based OSS/research programme with a verified application opening and suitable terms was confirmed today. SWoC remains tracked through 31 December; user's OSS workload remains paused. GSoC 2027 dates are not yet published; use the official general timeline only as a seasonal guide: https://developers.google.com/open-source/gsoc/timeline
+
+## 2) NEW 2028 JOBS & INTERNSHIPS
+- **NEW / STUDENT-ELIGIBLE, BATCH NOT EXPLICIT — Wylth (A3 Tech India), AI Implementation Intern:** recruitment began 24 November; listing expires **24 December 2026**. Current undergraduates/graduate students or recent graduates, any major; India remote preferred, or elsewhere if able to work IST; no visa sponsorship/relocation. 15–20 hours/week during term, full-time during breaks; start January or May 2027. Stipend not stated. Work directly with CTO on agentic AI workflows, process discovery, Claude/ChatGPT, connectors, APIs, automation and measurable deployment outcomes. Application asks for CV plus a 2-minute Loom demo of something built with Claude/ChatGPT. Strong match to user's agent/backend work and college-compatible hours; graduation batch 2028 is not explicitly named, so classify batch-specific eligibility as UNCONFIRMED, not guaranteed. Apply via listing: https://careercentral.pitt.edu/jobs/wylth-a3-tech-india-ai-implementation-intern/ ; employer/company listing: https://wellfound.com/jobs/5137182-ai-implementation-intern-remote-india-ist
+- **WATCH / TERMS AND BATCH UNCONFIRMED — Cehpoint, AI Engineering Intern (LLM Agents & Tool Use):** official careers page advertises remote India, ₹12,000–₹22,000/month, PPO path, Python/Node.js, LLM APIs, tool calling, RAG, vector DBs and evaluation. However, no graduation batch, weekly hours, duration or closing date is stated; a five-working-day practical project is part of selection. Treat as a lead to inspect, not a confirmed 2028 opening until terms are clarified. Official: https://www.cehpoint.co.in/careers/ai-engineer-intern-agents-tool-use
+- **ELIGIBILITY-GATED — MeitY/ARM C2S Internship 2027:** ₹50,000/month; Bangalore; 6–11 months from July 2027; deadline **13 December 2026**. Only nominations from 100 C2S-funded academic institutions; software track explicitly lists ECE/CSE/EEE (AI & DS not named); minimum 70% in 10th/12th, >7 CGPA, no active backlogs; max five nominations per university; candidate pays travel/accommodation and final interview may require Bangalore travel. Do not count as an eligible opportunity unless CIT is confirmed as one of the funded institutions and the programme confirms AI & DS equivalence. Official: https://c2s.gov.in/internship.jsp
+- Existing tracked Elip AI, PayPal, Intromech, BHASHINI, Labcorp, Dow and VSSC are not repeated as new; no verified material change found in this pass.
+
+## 3) NETWORK MAP
+- No new individual was promoted today. Wylth's posting confirms direct CTO interaction but does not name the CTO; no person should be invented. Existing Elip founder lead is already tracked; no repeat outreach recommended today. Connection status remains unknown.
+
+## 4) COMING SOON
+- **Wylth AI Implementation Intern:** January 2027 or May 2027 start; apply by 24 December 2026. Prepare a short Loom showing one working agent/tool integration and its measurable outcome.
+- **VSSC INT 09:** applications 15 February–15 March 2027 for May–July 2027 slot; branch/student-year/stipend checks remain pending.
+- **GSoC 2027:** expected seasonal cycle early 2027; exact 2027 dates unconfirmed. Monitor only; no OSS workload assigned.
+
+## 5) CHANGES
+- New Wylth listing adds a remote India, part-time-in-term AI implementation opportunity with a confirmed 24 December expiry and Jan/May start choices.
+- C2S/ARM official page confirms a strict 100-funded-institution nomination gate and self-funded Bangalore travel/accommodation; mark as highly gated rather than a broadly open India internship.
+- No verified deadline, stipend or eligibility change for previously tracked opportunities.
+
+## 6) DEADLINES WITHIN 30 DAYS
+- **11 Dec — Labcorp:** six-month full-time Mumbai role; 2028 batch unconfirmed.
+- **13 Dec — ARM C2S:** only if the institution is on the funded list; travel/accommodation self-funded; branch equivalence uncertain.
+- **15 Dec — BHASHINI:** ₹20,000/month; Noida in-person; institutional sponsorship and relocation logistics need confirmation.
+- **17 Dec — Dow:** final-year requirement likely gates 2028 student.
+- **24 Dec — Wylth:** remote India; 15–20 hours/week during term; batch not explicitly named.
+- **30 Dec — Cogniverse; 31 Dec — SWoC:** previously tracked; check workload and eligibility before action.
+
+## 7) HIGH-RELEVANCE ACTIVE OPPORTUNITIES
+1. Wylth — best new college-compatible AI-agent role; no stipend stated, batch wording not explicit.
+2. Elip AI — excellent technical fit and ₹75,000/month, but six-month commitment and remote-by-exception need resolution.
+3. PayPal — explicit 2028 batch and Chennai/Bengaluru; full-time/hybrid schedule.
+4. Intromech — remote, approximately 10 hours/week, ₹5,000/month; deadline 13 December.
+5. BHASHINI — AI/ML work and ₹20,000/month, but Noida logistics and degree equivalence are gates.
+
+## 8) GITHUB RELATIONSHIP / HIRING LEADS
+- GitHub global issue search surfaced mostly automated US internship tracker posts and unrelated issues; no new India-based 2028 role or credible contributor-to-hire pathway verified. Search results were noisy and not a substitute for official employer checks. No cold comments recommended.
+
+## 9) NEEDS VERIFICATION / SCAM-RISK POSTS
+- Wylth: stipend and exact internship duration not stated; 2028 batch not explicitly stated. The posting is mirrored on university career centre and Wellfound; use the linked application route and verify employer identity before sharing sensitive documents.
+- Cehpoint: official page states pay/PPO but omits cohort eligibility, duration and hours; verify written offer terms before committing, and evaluate the five-day practical task scope.
+- ARM C2S: confirm CIT is one of the 100 funded institutions; no self-funded travel.
+- Telegram: requested public channels were not all exhaustively indexable in this pass. No Telegram-only claims are counted as confirmed.
+
+## 10) TODAY'S ACTION PLAN
+1. Wylth: prepare a 2-minute Loom showing one concrete AgentGuard/agent workflow, what it does, how it was tested and one limitation; apply only after checking the expected full-time break schedule.
+2. Check whether CIT is a C2S-funded institution before spending any time on the ARM nomination route.
+3. Keep DSA as the primary study block; do not add an OSS commitment.
+
+## 11) ACCOUNTABILITY
+Yesterday's DSA completion remains unrecorded. Recovery task: one 45-minute session, one independently solved problem, and a five-line mistake review.
+
+## Continuity
+- Existing history retained; no records deleted.
+- Master records 247–248 added as distinct current internship leads; #247 Wylth and #248 Cehpoint. ARM C2S remains an eligibility-gated lead under the existing MeitY/C2S programme family rather than a new independent programme record.
+- User's financial constraint applied: Wylth is remote; ARM C2S explicitly requires candidates to arrange travel/accommodation themselves, so it is not an action unless institution and logistics are confirmed.
+
+---
+
+# Daily Opportunity Dashboard
+
 **Current report:** 8 December 2026
 
 ## 1) NEW PROGRAMS / OSS / RESEARCH
