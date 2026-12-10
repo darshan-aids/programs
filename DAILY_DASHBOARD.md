@@ -1,5 +1,75 @@
 # Daily Opportunity Dashboard
 
+**Current report:** 10 December 2026
+
+## 1) NEW PROGRAMS / OSS / RESEARCH
+- **CHANGED — Google Summer of Code 2027 officially announced 9 December.** This is an existing recurring programme (#1), not a new master record. Confirmed contributor application window: **15–30 March 2027, 18:00 UTC**; accepted mentoring organisations announced 18 February; contributor discussion window 18 February–14 March. Coding begins 24 May. Start preparation now only if/when OSS pause is lifted; user's current DSA-first strategy remains unchanged. Official announcement: https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html ; exact dates: https://developers.google.com/open-source/gsoc/timeline
+- No other new India-based OSS/research programme with suitable, verified terms was confirmed.
+
+## 2) NEW 2028 JOBS & INTERNSHIPS
+- **NEW / BATCH NOT EXPLICIT — Amgen, Undergrad Intern – Commercial Data Science (R-263913):** posted 9 December 2026; Hyderabad, onsite; six-month full-time internship. Currently enrolled in a 4- or 5-year bachelor's/integrated/dual-degree programme in Engineering, CS, AI/Data Science, Mathematics, Statistics, Economics or another quantitative discipline; minimum 65% or 6.5/10 CGPA (flexible for exceptional project work). This degree language includes AI & DS and current undergraduates, but graduation year 2028 is not explicitly named. India applicants are eligible; onsite Hyderabad required. Stipend, exact start date and closing date not stated in the accessible official posting. Work spans applied data science, decision science/quantitative analytics, ML engineering/MLOps; Python, SQL, R, Git, Databricks/cloud data platforms, visualisation, ML/GenAI. **Major gate:** six months full-time onsite, likely incompatible with ordinary semester attendance; investigate only if academic leave/semester plan makes it feasible. Official: https://careers.amgen.com/en/job/hyderabad/undergrad-intern-commercial-data-science/87/104374456768
+- **NEW / BATCH NOT EXPLICIT — Bluebex, AI/ML Intern:** official careers listing posted 4 December 2026; Bengaluru, full-time, six months; currently studying or recently graduated in CS, data science, mathematics or related field. India applicant; onsite Bengaluru. Stipend is offered but amount not disclosed; no deadline/start date stated. Skills: Python, statistics, NumPy, pandas, scikit-learn/PyTorch; LLM/search/summarisation, evaluation tests, SQL, Git, REST APIs. Graduation year 2028 not named; six-month full-time commitment is a major college compatibility gate. Official application: https://careers.bluebex.com/jobs/ai-ml-intern-ed350b?tab=apply
+- Do not count either role as explicitly 2028-confirmed. Amgen is a strong academic/degree match but full-time onsite; Bluebex is similarly gated. No new confirmed semester-compatible 2028 role was established today.
+
+## 3) NETWORK MAP
+- No new person met the evidence threshold today. Amgen and Bluebex postings do not identify a named recruiter or technical lead with a verified public hiring connection. Existing Wylth/Elip/PayPal leads remain in the tracker; no repetitive outreach recommended. Connection status unknown.
+
+## 4) COMING SOON
+- **GSoC 2027 — CONFIRMED:** contributor application 15–30 March 2027; organisation list 18 February; discussion 18 February–14 March. If the user resumes OSS, choose at most 1–2 projects in January, read contributor docs and AI-use policy, set up locally, and make meaningful tests/docs/code contributions before proposal season. Do not promote Pyodide as a GSoC target (repo rule).
+- **VSSC INT 09:** applications 15 February–15 March 2027; May–July slot. Branch/year/stipend details still need checking.
+- **Amgen Scholars IIIT Hyderabad:** 1 February 2027 deadline; already tracked. Verify research intent and full-time attendance before preparing.
+
+## 5) CHANGES
+- **GSoC:** major status/date change; 2027 cycle officially announced, exact dates now confirmed. Update existing record #1; no duplicate programme record.
+- Amgen and Bluebex are new employer roles, but both are batch-unconfirmed and full-time onsite; retain as eligibility/college-compatibility gated.
+- Existing Wylth, Cehpoint, Elip, PayPal, Intromech, BHASHINI, Labcorp, Dow and VSSC records had no verified material change in this pass.
+
+## 6) DEADLINES WITHIN 30 DAYS
+- **11 Dec — Labcorp:** six-month full-time Mumbai role; 2028 batch unconfirmed.
+- **13 Dec — ARM C2S:** only if institution/degree gate confirmed; candidate-funded travel/accommodation.
+- **15 Dec — BHASHINI:** ₹20,000/month, Noida onsite; sponsorship and relocation logistics.
+- **17 Dec — Dow:** final-year wording likely gates current 2028 student.
+- **24 Dec — Wylth:** remote India, 15–20 hours/week in term; batch not explicit.
+- **30 Dec — Cogniverse; 31 Dec — SWoC:** tracked; workload/eligibility gate.
+- **No published closing date — Amgen/Bluebex:** applications appear live on employer pages; do not invent deadlines.
+
+## 7) HIGH-RELEVANCE ACTIVE OPPORTUNITIES
+1. **Wylth:** best new college-compatible agentic-AI lead; 15–20 hours/week in term; batch not explicit, stipend absent.
+2. **Elip AI:** explicit 2028 eligibility and ₹75,000/month; six months and remote-by-exception need resolution.
+3. **PayPal:** explicit 2028 batch, Chennai/Bengaluru; full-time/hybrid schedule.
+4. **Amgen:** AI & DS explicitly within degree categories; Hyderabad onsite, six months full-time, batch not explicit.
+5. **Bluebex:** AI/ML work and stipend; Bengaluru onsite, six months full-time, batch not explicit.
+6. **Intromech:** remote part-time and ₹5,000/month; lower stipend, deadline 13 Dec.
+
+## 8) GITHUB RELATIONSHIP / HIRING LEADS
+- GitHub issue search on 10 December surfaced an automated job-watcher entry for MakeUForward Digital Solution, AI Engineer Intern, India. The source was an aggregator issue linking to LinkedIn, not an official employer careers page; graduation batch, pay, duration and official application route were not independently verified. **NEEDS VERIFICATION; not counted as an active qualifying role.**
+- No new verified contributor-to-hire path or India/2028-specific GitHub hiring signal. No cold comments recommended.
+
+## 9) NEEDS VERIFICATION / SCAM-RISK POSTS
+- **Amgen:** official role page confirms current undergraduate degree categories and six-month full-time onsite Hyderabad role; graduation year, stipend, start date and deadline not disclosed in the accessible page. Confirm schedule and compensation before proceeding.
+- **Bluebex:** official page confirms six-month full-time Bengaluru role and says stipend, but amount/start/deadline absent; 2028 graduation not named. Apply only through company careers page; never pay.
+- **MakeUForward:** GitHub job-radar signal only; not independently verified with employer.
+- Telegram indexing remains partial; no claim that all 13 channels were exhaustively scanned. Startup newsletters/boards are also not uniformly public/indexable; only employer-confirmed roles are counted.
+
+## 10) TODAY'S ACTION PLAN
+1. Keep DSA as the main priority. Do not take on six-month full-time onsite roles without a realistic academic plan.
+2. If considering Amgen, check the official role and whether six-month Hyderabad attendance can fit; do not spend on relocation before confirming stipend and start date.
+3. Bluebex is lower priority unless six-month Bengaluru full-time work is feasible.
+4. GSoC is now officially dated, but keep it watch-only while OSS is paused.
+
+## 11) ACCOUNTABILITY
+Yesterday's DSA completion remains unrecorded. Small recovery target: one 45-minute session, one independently solved problem, and a five-line mistake review.
+
+## Continuity
+- Existing history retained; zero-deletion principle preserved.
+- Added #249 Amgen and #250 Bluebex as distinct employer roles.
+- Updated existing GSoC record #1 with confirmed 2027 dates; no duplicate GSoC record created.
+- Header count reconciled to 250 retained numbered records. Previous reports and eligibility-gated records remain intact.
+
+---
+
+# Daily Opportunity Dashboard
+
 **Current report:** 9 December 2026
 
 ## 1) NEW PROGRAMS / OSS / RESEARCH
