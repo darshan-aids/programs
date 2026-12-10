@@ -1,7 +1,7 @@
 # OSS / AI / Research Opportunity Master List
 
 **Register version:** v0.5  
-**Retained records:** 241  
+**Retained records:** 250  
 **Purpose:** Zero-deletion master register of OSS, AI/ML research, internships, fellowships, government, student-community, hackathon and adjacent career opportunities.
 
 ## Master Records
@@ -321,3 +321,11 @@
 247. Wylth (A3 Tech India) — AI Implementation Intern — recruitment began 24 November 2026; listing expires 24 December 2026; remote, India preferred (other locations possible if candidate can work IST); current undergraduate/graduate students or recent graduates, any major; 15–20 hours/week during term and full-time during breaks; start January 2027 or May 2027; stipend and exact duration not stated. Work directly with CTO on practical AI workflow discovery, agentic automation, Claude/ChatGPT, connectors and APIs; application requires CV plus 2-minute Loom demo. No visa sponsorship or relocation. Graduation batch 2028 is not explicitly stated; treat as student-eligible but batch-unconfirmed. Status: ACTIVE / STUDENT-ELIGIBLE / BATCH-UNCONFIRMED. Application listing: https://careercentral.pitt.edu/jobs/wylth-a3-tech-india-ai-implementation-intern/ ; employer listing: https://wellfound.com/jobs/5137182-ai-implementation-intern-remote-india-ist
 
 248. Cehpoint — AI Engineering Intern (LLM Agents & Tool Use) — official careers page advertises remote India, ₹12,000–₹22,000/month, PPO path, Python/Node.js, LLM APIs, structured tool calling, RAG, vector databases and benchmark evaluation; five-working-day practical project in selection. Graduation batch, student status, duration, weekly hours and deadline not stated. Status: WATCH / ELIGIBILITY-AND-TERMS-UNCONFIRMED; do not count as confirmed 2028 role until terms are verified. Official: https://www.cehpoint.co.in/careers/ai-engineer-intern-agents-tool-use
+
+
+249. Amgen — Undergrad Intern, Commercial Data Science (R-263913) — posted 9 December 2026; Hyderabad onsite; six-month full-time internship. Currently enrolled in a 4- or 5-year bachelor's/integrated/dual-degree programme in Engineering, CS, AI/Data Science, Mathematics, Statistics, Economics or another quantitative discipline; minimum 65% or 6.5/10 CGPA (flexible for exceptional project work). India applicants eligible; onsite Hyderabad required. Batch 2028 not explicitly stated. Stipend, start date and deadline not stated in accessible official listing. Work spans applied data science, decision science/quantitative analytics, ML engineering/MLOps; Python, SQL, R, Git, Databricks/cloud data platforms, visualisation, ML/GenAI. Status: ACTIVE / DEGREE-FIT / BATCH-UNCONFIRMED / SIX-MONTH-FULL-TIME-ONSITE GATED. Official: https://careers.amgen.com/en/job/hyderabad/undergrad-intern-commercial-data-science/87/104374456768
+
+250. Bluebex — AI/ML Intern — official careers listing posted 4 December 2026; Bengaluru onsite; full-time six-month internship; currently studying or recently graduated in CS, data science, mathematics or related field. India applicants; onsite Bengaluru required. Stipend offered but amount not disclosed; deadline and start date not stated. Skills: Python, statistics, NumPy, pandas, scikit-learn/PyTorch, LLM/search/summarisation, evaluation tests, SQL, Git, REST APIs. Graduation year 2028 not explicitly stated. Status: ACTIVE / BATCH-UNCONFIRMED / SIX-MONTH-FULL-TIME-ONSITE GATED. Official application: https://careers.bluebex.com/jobs/ai-ml-intern-ed350b?tab=apply
+
+## Existing programme change — GSoC 2027 (record #1)
+Officially announced 9 December 2026. Confirmed contributor application period: 15–30 March 2027, 18:00 UTC; accepted mentoring organizations published 18 February; contributor discussion window 18 February–14 March; coding begins 24 May. This updates the recurring programme's cycle status and timeline; do not create a duplicate record. Sources: https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html ; https://developers.google.com/open-source/gsoc/timeline
