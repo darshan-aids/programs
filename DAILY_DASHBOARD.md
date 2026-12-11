@@ -1,5 +1,78 @@
 # Daily Opportunity Dashboard
 
+**Current report:** 11 December 2026
+
+## 1) NEW PROGRAMS / OSS / RESEARCH
+- **Uplink 2027 — shortlist-stage reminder, not a new application.** Official IKDD page says mentor interaction at CODS/DAIICT Gandhinagar is **13–16 December 2026**, for shortlisted candidates only. Applications closed 6 November; applicants had to be third-year bachelor's students at deadline, any department, and obtain institutional NOC. Internship is full-time 40 h/week for 3 months from 1 May 2027; ₹50,000 total on successful completion. If the user applied and was shortlisted, check the email and travel feasibility; otherwise no action. Official: https://ikdd.acm.org/uplink-2027.php
+- **GSoC 2027 remains confirmed:** applications 15–30 March 2027; accepted organisations 18 February; discussion 18 February–14 March. OSS pause unchanged. Official: https://developers.google.com/open-source/gsoc/timeline
+- No new India-based research/OSS application with verified 2028 fit found.
+
+## 2) NEW 2028 JOBS & INTERNSHIPS
+- **NEW / BATCH-UNCONFIRMED — Zebra Technologies, 2027 (6 Month) Internship – Software Engineering, JR104331:** official listing posted around 10 December; Bengaluru, full-time, six months; concurrent enrolment in a degree-seeking post-secondary institution required, but graduation year/2028 batch not specified on official page. Work authorization must not require sponsorship now or later. No stipend disclosed; deadline **11 December 2026**. Hybrid flexibility described by company, but this is a six-month full-time commitment and Bengaluru presence. Basic MS Office/technology familiarity, communication and learning agility. **Not counted as 2028-confirmed; do not relocate without written pay and schedule details.** Official ATS: https://zebra.wd501.myworkdayjobs.com/en-GB/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331
+- **NEW / BATCH-UNCONFIRMED — EPYC, Software Engineer Intern:** official hiring page says India-remote, six-month full-time internship, rolling onboarding, students/recent graduates who already build with AI; React/TypeScript, Node APIs, LLM/RAG/tool-calling/agents/evals, Cloudflare deployment. PPO may be offered to strong interns. Stipend, graduation batch, exact start date and weekly hours beyond full-time are not stated. India applicants can apply remotely; no relocation stated. **Not college-compatible by default and not explicitly 2028-eligible.** Official: https://hire.epyc.in/epyc/software-engineer-intern-5wsnnx
+- **CHANGED / CLARIFIED — Elip AI #242:** YC's current official listing explicitly confirms India-based students/recent graduates in batches **2026–2030**, all branches; ₹75,000/month; six months; Gurugram preferred onsite, remote India by exception; company says it covers living expenses for onsite interns under its policy; no fees/bond. The 2028 eligibility is therefore CONFIRMED, unlike earlier dashboard wording. Still a six-month commitment; hours/start date and remote approval must be settled in interview. Apply only at https://dashboard.tryelip.ai/jobs/PsnWr ; YC evidence: https://www.ycombinator.com/companies/elip-ai/jobs/Z3IDeCh-software-engineer-intern-6-months-ppo-opportunity
+- Existing Wylth remains active through 24 December (15–20 h/week during term, India remote, batch not explicit); Intromech deadline 13 December; PayPal explicitly 2028-eligible. No other new role is promoted as confirmed 2028.
+
+## 3) NETWORK MAP
+- No new individual met the evidence threshold today. Existing Elip/PayPal/Wylth contacts are already tracked; avoid repeat outreach absent a new person or meaningful signal. Connection status unknown.
+- Uplink mentors are named on the official page, but the interaction is only for shortlisted applicants; do not cold-contact faculty or imply a shortlist.
+
+## 4) COMING SOON
+- **GSoC 2027 — confirmed:** 15–30 March contributor applications. Only watch while OSS pause remains.
+- **VSSC INT 09:** 15 February–15 March 2027 application window; May–July slot; branch/year/stipend details still require official confirmation.
+- **Amgen Scholars IIIT Hyderabad:** 1 February 2027 deadline; already tracked, full-time eight-week research and PhD intent requirements apply.
+
+## 5) CHANGES
+- Elip #242: official YC listing now explicitly confirms batches 2026–2030, ₹75k/month, all branches, remote India by exception and living-expense support for onsite interns. Reclassify 2028 eligibility from previously ambiguous to confirmed; retain six-month college-compatibility gate.
+- Uplink #230: confirm shortlisted-candidate interaction date as 13–16 December (not 13–15); application remains closed.
+- Zebra and EPYC are new records but not confirmed 2028 openings.
+
+## 6) DEADLINES WITHIN 30 DAYS
+- **11 Dec — Zebra JR104331:** deadline today; batch not explicit; six-month full-time Bengaluru.
+- **13 Dec — Intromech:** ₹5,000/month, remote India, part-time; check official employer/application status.
+- **13–16 Dec — Uplink mentor interaction:** shortlisted candidates only; not a new application deadline.
+- **15 Dec — BHASHINI:** ₹20,000/month, Noida onsite; sponsorship and relocation logistics gate.
+- **17 Dec — Dow:** final-year wording likely gates current 2028 student.
+- **24 Dec — Wylth:** remote India, 15–20 h/week during term; batch not explicit.
+- **30 Dec — Cogniverse; 31 Dec — SWoC:** already tracked; check duration/workload and fee conditions before any action.
+
+## 7) HIGH-RELEVANCE ACTIVE OPPORTUNITIES
+1. **Elip AI:** strongest newly clarified 2028 match; ₹75k/month, India remote by exception, but six months.
+2. **Wylth:** strongest term-time hours fit; 15–20 h/week, remote India; batch and stipend unconfirmed.
+3. **PayPal:** explicit 2028; Chennai/Bengaluru; full-time/hybrid.
+4. **Intromech:** remote part-time, ₹5k/month; deadline 13 December.
+5. **EPYC:** technically relevant, India remote, but six-month full-time and batch/pay unconfirmed.
+6. **Zebra:** deadline today; not 2028-confirmed and six-month full-time Bengaluru.
+
+## 8) GITHUB RELATIONSHIP / HIRING LEADS
+- No new credible India/2028 GitHub-origin hiring or contributor-to-hire signal verified today. No unsolicited issue comments recommended.
+
+## 9) NEEDS VERIFICATION / SCAM-RISK
+- Zebra: official listing does not explicitly say 2028; no stipend amount; six-month full-time; verify exact internship dates and hybrid attendance before application.
+- EPYC: official page omits stipend and graduation batch; full-time six months. Confirm compensation and academic fit in writing.
+- Zintlr Telegram claims are not supported by the company's current careers page, which says no openings; do not treat as active.
+- Noise SWE internship aggregator claims for 2026/2027 were not matched by an official SWE posting; Noise's current official jobs page did not establish that role.
+- Telegram indexing partial; all 13 channels cannot be claimed exhaustively checked. The surfaced IT Referral Jobs channel showed mixed referral/experienced-role posts, not verified 2028 openings.
+
+## 10) TODAY'S ACTION PLAN
+1. **Elip:** apply only if a six-month schedule is realistically possible; use its direct employer application and explicitly ask whether remote India can be approved.
+2. **Wylth:** prepare the requested two-minute Loom and submit before 24 December if the January/May schedule works.
+3. **Intromech:** decide by 13 December only if its short part-time commitment is still practical.
+4. Keep DSA as the main study priority; no new OSS workload.
+
+## 11) ACCOUNTABILITY
+Yesterday's DSA completion is unrecorded. Recovery task: one 45-minute session, one independently solved problem, and a five-line mistake review.
+
+## Continuity
+- Added #251 Zebra and #252 EPYC as separate eligibility/terms-gated roles.
+- Updated Elip #242 eligibility details and Uplink #230 interaction date.
+- No records deleted. Master retained-record count updated to 252.
+- Telegram and some startup newsletter sources were only partially indexable; report does not claim exhaustive channel coverage.
+
+---
+
+# Daily Opportunity Dashboard
+
 **Current report:** 10 December 2026
 
 ## 1) NEW PROGRAMS / OSS / RESEARCH
