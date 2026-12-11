@@ -1,7 +1,7 @@
 # OSS / AI / Research Opportunity Master List
 
 **Register version:** v0.5  
-**Retained records:** 250  
+**Retained records:** 252  
 **Purpose:** Zero-deletion master register of OSS, AI/ML research, internships, fellowships, government, student-community, hackathon and adjacent career opportunities.
 
 ## Master Records
@@ -329,3 +329,8 @@
 
 ## Existing programme change — GSoC 2027 (record #1)
 Officially announced 9 December 2026. Confirmed contributor application period: 15–30 March 2027, 18:00 UTC; accepted mentoring organizations published 18 February; contributor discussion window 18 February–14 March; coding begins 24 May. This updates the recurring programme's cycle status and timeline; do not create a duplicate record. Sources: https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html ; https://developers.google.com/open-source/gsoc/timeline
+
+
+251. Zebra Technologies — 2027 (6 Month) Internship, Software Engineering (JR104331) — official ATS listing checked 11 December 2026; Bengaluru, India; full-time, six months; concurrent enrolment in a degree-seeking post-secondary institution; graduation year/2028 batch not specified. Work authorization must not require sponsorship now or in future. No stipend disclosed; deadline 11 December 2026. Basic MS Office/technology familiarity, communication and learning agility. Hybrid flexibility described by employer, but six-month full-time commitment and Bengaluru location make it college/finance gated. Status: ACTIVE AT CHECK / BATCH-UNCONFIRMED / FULL-TIME-ONSITE-LEANING GATED. Official: https://zebra.wd501.myworkdayjobs.com/en-GB/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331
+
+252. EPYC — Software Engineer Intern — official hiring page checked 11 December 2026; India-remote; six-month full-time internship; students and recent graduates who already build with AI; graduation batch not specified. Work includes React/TypeScript, Node APIs, LLM features, RAG, tool calling, agents, structured output, simple evals and Cloudflare deployment. Rolling onboarding; PPO possible for strong interns. Stipend, exact start date and batch eligibility not disclosed. Status: ACTIVE LISTING / BATCH-AND-COMPENSATION-UNCONFIRMED / SIX-MONTH-FULL-TIME GATED. Official: https://hire.epyc.in/epyc/software-engineer-intern-5wsnnx
