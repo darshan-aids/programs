@@ -78,7 +78,7 @@ Yesterday's DSA completion remains unrecorded. Recovery task: one 45-minute sess
 **Current report:** 11 December 2026
 
 ## 1) NEW PROGRAMS / OSS / RESEARCH
-- **Uplink 2027 — shortlist-stage reminder, not a new application.** Official IKDD page says mentor interaction at CODS/DAIICT Gandhinagar is **13–16 December 2026**, for shortlisted candidates only. Applications closed 6 November; applicants had to be third-year bachelor's students at deadline, any department, and obtain institutional NOC. Internship is full-time 40 h/week for 3 months from 1 May 2027; ₹50,000 total on successful completion. If the user applied and was shortlisted, check the email and travel feasibility; otherwise no action. Official: https://ikdd.acm.org/uplink-2027.php
+- **Uplink 2027 — shortlist-stage reminder, not a new application.** Official IKDD page says mentor interaction at CODS/DAIICT Gandhinagar is **13–15 December 2026**, for shortlisted candidates only. Applications closed 6 November; applicants had to be third-year bachelor's students at deadline, any department, and obtain institutional NOC. Internship is full-time 40 h/week for 3 months from 1 May 2027; ₹50,000 total on successful completion. If the user applied and was shortlisted, check the email and travel feasibility; otherwise no action. Official: https://ikdd.acm.org/uplink-2027.php
 - **GSoC 2027 remains confirmed:** applications 15–30 March 2027; accepted organisations 18 February; discussion 18 February–14 March. OSS pause unchanged. Official: https://developers.google.com/open-source/gsoc/timeline
 - No new India-based research/OSS application with verified 2028 fit found.
 
@@ -99,13 +99,13 @@ Yesterday's DSA completion remains unrecorded. Recovery task: one 45-minute sess
 
 ## 5) CHANGES
 - Elip #242: official YC listing now explicitly confirms batches 2026–2030, ₹75k/month, all branches, remote India by exception and living-expense support for onsite interns. Reclassify 2028 eligibility from previously ambiguous to confirmed; retain six-month college-compatibility gate.
-- Uplink #230: confirm shortlisted-candidate interaction date as 13–16 December (not 13–15); application remains closed.
+- Uplink #230: confirm shortlisted-candidate interaction date as 13–15 December (not 13–15); application remains closed.
 - Zebra and EPYC are new records but not confirmed 2028 openings.
 
 ## 6) DEADLINES WITHIN 30 DAYS
 - **11 Dec — Zebra JR104331:** deadline today; batch not explicit; six-month full-time Bengaluru.
 - **13 Dec — Intromech:** ₹5,000/month, remote India, part-time; check official employer/application status.
-- **13–16 Dec — Uplink mentor interaction:** shortlisted candidates only; not a new application deadline.
+- **13–15 Dec — Uplink mentor interaction:** shortlisted candidates only; not a new application deadline.
 - **15 Dec — BHASHINI:** ₹20,000/month, Noida onsite; sponsorship and relocation logistics gate.
 - **17 Dec — Dow:** final-year wording likely gates current 2028 student.
 - **24 Dec — Wylth:** remote India, 15–20 h/week during term; batch not explicit.
