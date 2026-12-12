@@ -1,5 +1,80 @@
 # Daily Opportunity Dashboard
 
+**Current report:** 12 December 2026
+
+## 1) NEW PROGRAMS / OSS / RESEARCH
+- No new India-based research/OSS application with verified suitable funding and 2028 eligibility was confirmed today.
+- **GSoC 2027 — confirmed cycle unchanged:** contributor applications 15–30 March 2027; accepted organisations 18 February; discussions 18 February–14 March. The 2027 timeline is official. User's OSS pause remains; watch-only. https://developers.google.com/open-source/gsoc/timeline
+
+## 2) NEW 2028 JOBS & INTERNSHIPS
+- **NEW / STUDENT-ELIGIBLE / BATCH-NOT-EXPLICIT — Taskdesk, Student Software Engineer (part-time):** employer's 10 December 2026 Hacker News post advertises remote work "US or anywhere"; 15–20 hours/week; US$22–27/hour; enrolled university students in any country; local employment contract and benefits where the employee lives; TypeScript/JavaScript, Node.js, React, Electron, tests and docs. India is included by the worldwide statement, subject to the employer's ability to issue a local Indian employment contract. No graduation year, duration or deadline stated. Apply directly by email to jobs@taskdesk.dev with CV and a few lines about something built; official role page https://taskdesk.dev/careers-student-software-engineer.html (official site could not be fetched in this pass; original employer HN post and corroborating listing reviewed). Status: ACTIVE AT CHECK / INDIA-REMOTE CLAIMED / LOCAL EMPLOYMENT CONTRACT MUST BE CONFIRMED / 2028 BATCH NOT EXPLICIT. HN source: https://news.ycombinator.com/item?id=50716606 ; public repo: https://github.com/taskdeskdev/taskdesk
+- **NEW / THIRD-YEAR-ELIGIBLE / TERMS-GATED — Rishabh iTech, AI/ML & Automation Intern:** employer's LinkedIn job post says B.E./B.Tech 3rd- or 4th-year students or recent graduates in CS, IT, AI & DS or related branches; six months, hybrid Mumbai; paid internship or project-wise incentives, exact amount shared with selected candidates; deadline 30 December 2026. Python, ML/LLM APIs, automation, APIs/JSON, data handling, Git/GitHub. Apply via employer's Google Form: https://docs.google.com/forms/d/e/1FAIpQLSf-x_bFqEr5XCEDvEHd4SHxyCdK0JMn44Am-Kat3Blxmqx1Mg/viewform . A 72-hour assessment project is required. Not a direct ATS page; ask for fixed stipend, Mumbai attendance and assessment scope before investing time. Status: ACTIVE LISTING / CURRENT THIRD-YEAR RULE FITS / PAY-AND-COLLEGE-COMPATIBILITY GATED. Job poster: Sujal Shah, https://www.linkedin.com/in/sujal-shah-0a5b91245
+- **CHANGED / ELIGIBILITY-GATED — EPYC #252:** official role page specifies final-year students or graduates in the last year (0–1 years' experience), not all current students. Six months full-time remote India; stipend ₹10,000–₹15,000/month; 2028 third-year eligibility is not established. Do not count as eligible for this user unless the employer confirms final-year status can include the current academic year. Official: https://hire.epyc.in/epyc/software-engineer-intern-5wsnnx
+- **NEW / OVERSEAS-LOCATION-GATED — PayPal, Software Engineer Intern - Backend (R0138931):** six months full-time from 24 May 2027; graduation Dec 2027–mid 2028; CS/related bachelor's or master's; Java/Spring/Hibernate, REST, unit testing, SQL/Oracle/MySQL; Singapore onsite. Pay not disclosed. India-based students may meet degree timing, but the role is in Singapore and requires local immigration eligibility; no India-remote option or relocation funding confirmed. Do not prioritise given current travel/relocation constraint. Official listing: https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931
+- **Existing PayPal India R0138921 remains ACTIVE:** official listing confirms 2028 graduation, Chennai/Bengaluru, full-time internship, hybrid model; role schedule and academic compatibility still need checking. https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921
+
+## 3) NETWORK MAP
+- **NOW — Sujal Shah, job poster, Rishabh iTech.** Public LinkedIn profile: https://www.linkedin.com/in/sujal-shah-0a5b91245 . Signal: posted the AI/ML & Automation internship with a 30 December deadline and explicitly lists third-/fourth-year AI & DS students. Connection status unknown. Best first contact: ask whether the internship has a fixed monthly stipend versus project incentives, expected in-office days in Mumbai, and whether the 72-hour assessment is unpaid and bounded. Referral ask is not appropriate; the poster is already the hiring contact. Do not share sensitive documents before verifying the process.
+- No additional SOON/LONG-TERM individual met today's evidence threshold. Taskdesk's public repo is a credible project-level relationship path, but no maintainer was named in the verified job post; inspect contributor docs/issues and only engage with a relevant technical contribution, not a cold unrelated comment.
+
+## 4) COMING SOON
+- **GSoC 2027 — CONFIRMED:** contributor applications 15–30 March 2027; organisation list 18 February. If OSS pause changes, begin one-project discovery in January; do not start an extra workstream now.
+- **VSSC INT 09:** published application window 15 February–15 March 2027 for 1 May–31 July slot; branch/stipend/year eligibility still requires official instructions. https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp
+- **Amgen Scholars Asia / IIIT Hyderabad:** deadline 1 February 2027; record #226 remains active/eligibility-gated. Check full-time attendance, PhD-intent statement and referee deadline before preparing. https://amgenscholars.iiit.ac.in/
+
+## 5) CHANGES
+- **EPYC #252:** eligibility clarified to final-year students/recent graduates only; official stipend ₹10k–15k/month. Current third-year 2028 eligibility not established.
+- **Amgen #249:** corrected official requisition to R-263911 (the previous record had a mismatched requisition ID in its URL).
+- **Google Student Researcher India #234:** official page states 4 December 2026 deadline and now returns job-not-found; classify INACTIVE/EXPIRED. A different Google Student Researcher listing closing 13 December is EMEA-location only and requires living in one of the listed EMEA countries for the full engagement, so it is not an India-remote substitute.
+- **PayPal R0138931:** new Singapore-only backend role matches Dec 2027–mid-2028 graduation, but is overseas and not recommended under current relocation constraint.
+
+## 6) DEADLINES WITHIN 30 DAYS
+- **13 Dec — ARM C2S 2027:** ₹50,000/month, Bangalore, 6–11 months; only nominations from 100 C2S-funded institutions; CSE/ECE/EEE listed for software/hardware, AI & DS not explicitly listed; candidate-funded travel/accommodation. Do not pursue unless CIT and degree equivalence are confirmed and the costs are covered. https://c2s.gov.in/internship.jsp
+- **13 Dec — Intromech:** ₹5,000/month, remote, about 10 h/week; listing says year 1/2/3 students; check application still open and employer terms. https://unstop.com/internships/software-development-engineer-internship-intromech-1833853
+- **15 Dec — BHASHINI:** ₹20,000/month, Noida onsite; institution sponsorship and AI & DS degree equivalence required; no travel/accommodation support confirmed. https://www.meity.gov.in/static/uploads/2026/12/f980521198411c4ff3852a01e6ab95f5.pdf
+- **17 Dec — Dow:** final-year wording likely gates current third-year 2028 student. https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Navi-Mumbai-IND/IS-Campus-Internship-2027_R2070314
+- **24 Dec — Wylth:** remote India, 15–20 h/week in term; batch not explicit; prepare requested two-minute Loom only if January/May schedule is realistic. https://careercentral.pitt.edu/jobs/wylth-a3-tech-india-ai-implementation-intern/
+- **30 Dec — Rishabh iTech:** AI/ML & Automation, six months hybrid Mumbai; pay terms need confirmation.
+- **30 Dec — Cogniverse; 31 Dec — SWoC:** existing records; workload/eligibility gates remain.
+
+## 7) HIGH-RELEVANCE ACTIVE OPPORTUNITIES
+1. **Taskdesk:** strongest new college-compatible remote lead today; 15–20 h/week and $22–27/hour, worldwide claim; confirm local Indian employment/payroll and interview process.
+2. **Elip AI:** explicit 2028 eligibility and ₹75,000/month; six months, remote India by exception, ask about schedule/approval.
+3. **PayPal India R0138921:** explicit 2028 batch; Chennai/Bengaluru; full-time/hybrid.
+4. **Wylth:** 15–20 h/week in term, remote India; batch and stipend not explicit.
+5. **Rishabh iTech:** explicit third-/fourth-year AI & DS fit, but six-month hybrid Mumbai and variable/undisclosed pay.
+6. **Intromech:** remote, part-time, ₹5,000/month; deadline 13 December.
+
+## 8) GITHUB RELATIONSHIP / HIRING LEADS
+- **Taskdesk** (https://github.com/taskdeskdev/taskdesk) is directly connected to the new student-engineer opening; role explicitly welcomes relevant PRs but does not require them. Repo search confirmed the public repository exists; no intern/hiring issue surfaced in the repo issue search. Do not create a speculative issue or low-value PR. First read README/contribution guidance, run the project locally, and only submit a useful fix/test if it is genuinely needed.
+- No additional verified India/2028 GitHub-origin hiring signal found.
+
+## 9) NEEDS VERIFICATION / SCAM-RISK
+- Taskdesk: employer's worldwide/India local-employment statement is from its HN post and is corroborated by job-board listings; confirm Indian payroll/employment contract and payment method directly. No fee is indicated; never pay for recruitment.
+- Rishabh iTech: employer LinkedIn post is direct, but exact compensation is not disclosed until selection; 72-hour assessment may be substantial. Ask for stipend, scope and attendance before beginning.
+- EPYC: current third-year status does not meet the posted final-year/recent graduate criterion unless employer clarifies otherwise.
+- Google EMEA Student Researcher deadline 13 Dec is not India-remote; don't infer eligibility from the India-only expired listing.
+- Telegram indexing was partial; no claim of exhaustive access to all 13 channels. Aggregator-only listings are not promoted without employer corroboration.
+
+## 10) TODAY'S ACTION PLAN
+1. **Taskdesk:** check whether a local Indian employment contract is feasible; if yes, send CV and a concise note linking one relevant project. Optional PR only after understanding the codebase.
+2. **Rishabh iTech:** ask for fixed stipend vs incentive, Mumbai attendance, and bounded assessment details before applying.
+3. **Intromech:** only if a short remote part-time task is useful; deadline 13 December.
+4. Do not spend on Singapore/Noida/Bengaluru relocation without confirmed funding. Keep DSA as the main study priority.
+
+## 11) ACCOUNTABILITY
+Yesterday's DSA completion remains unrecorded. Recovery task: one 45-minute session, one independently solved problem and a five-line mistake review.
+
+## Continuity
+- Added #253 Taskdesk and #254 Rishabh iTech; added #255 PayPal Singapore Backend as overseas/relocation-gated.
+- Updated #252 EPYC eligibility/stipend, #249 Amgen requisition ID, and #234 Google Student Researcher India expired status.
+- Updated dashboard only after reading existing dashboard/master/rules. No existing records deleted.
+- Public Telegram indexing remained partial; this report does not claim exhaustive channel coverage.
+
+---
+
+# Daily Opportunity Dashboard
+
 **Current report:** 11 December 2026
 
 ## 1) NEW PROGRAMS / OSS / RESEARCH
