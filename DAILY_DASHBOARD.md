@@ -1,5 +1,85 @@
 # Daily Opportunity Dashboard
 
+**Current report:** 13 December 2026
+
+## 1) NEW PROGRAMS / OSS / RESEARCH
+- No genuinely new India-based research/OSS application with verified current eligibility and suitable funding was confirmed today.
+- **GSoC 2027 — confirmed timeline unchanged:** mentoring-organisation applications 18 January–2 February; accepted organisations 18 February; contributor discussion 18 February–14 March; contributor applications 15–30 March 2027. User's OSS pause remains; watch-only. Official: https://developers.google.com/open-source/gsoc/timeline
+- **COMING SOON — MBZUAI MGRIP 2027:** opens 1 January and closes 28 February 2027; four-week Abu Dhabi residency 7 June–2 July. Officially fully funded with accommodation, health insurance, visa, airfares, airport transfers and stipend. Eligibility: penultimate-year STEM undergraduate/master's, expected degree completion after September 2027, CGPA 3.5/4 or equivalent, and English proficiency evidence/waiver. For a 2028 B.Tech student, year-of-study and graduation timing appear aligned; CGPA and English proof are gates. Particularly relevant projects: Attacking and Defending LLM Agents; AI Agents for Secure OS Kernel Development; Visual Skepticism for AI Agents. Prepare transcript, registrar enrollment letter with expected graduation, English-medium letter/test, passport, CV and SOP. Official: https://mbzuai.ac.ae/academics/pathway-programs/mbzuai-global-research-internship-program
+
+## 2) NEW 2028 JOBS & INTERNSHIPS
+- **NEW / THIRD-YEAR-ELIGIBLE / SIX-MONTH-ONSITE-GATED — NICSI Winter Internship 2026 (Jan–Jun 2027):** official NICSI scheme accepts B.Tech/B.E. students in relevant domains including Artificial Intelligence, Data Science and ML; undergraduate must have completed or appeared in second-year/fourth-semester exams and have at least 70% in Class 12. This matches the stated study-year/degree rule for a third-year AI & DS student, conditional on Class 12 cutoff. 30 paid positions across AI/LLMs/agentic AI, cyber security, cloud/data, software/backend/frontend, DevOps, blockchain, testing and e-governance. Six months, New Delhi; India applicants explicitly eligible. Scheme says paid but stipend amount is governed by government policy/competent-authority approval and does not publish a fixed amount. Application window 20 Nov–20 Dec 2026. NOC/forwarding letter covering full six months and marksheets required. No accommodation/relocation support confirmed. College compatibility and travel/living cost are significant gates. Apply only through official NICSI portal: https://nicsi.nic.in/nicsi/internship/ ; application page: https://nicsi.nic.in/nicsi/internship/apply/ ; scheme PDF: https://nicsi.nic.in/nicsi/pdfs/internship/NICSI_Internship_Scheme_Updated_20_nov_2026.pdf . Discovery: Course Joiner Telegram post, independently verified against NICSI's own scheme and portal. Status: ACTIVE / THIRD-YEAR-STUDY-YEAR-ELIGIBLE / CLASS-12-CUTOFF-GATED / PAID-AMOUNT-UNSPECIFIED / SIX-MONTH-NEW-DELHI-AND-NOC-GATED.
+- No new role with explicit 2028 graduation-year eligibility and a confirmed India-compatible schedule was verified today. Taskdesk #253 remains a student-eligible global remote role but batch is not explicit; Elip #242 remains explicit 2028 eligible but six-month commitment; Wylth #247 remains student-eligible, batch-unconfirmed.
+
+## 3) NETWORK MAP
+- No new named individual met the evidence threshold. Existing Taskdesk/Rishabh/Elip/PayPal leads are already tracked; no repeat outreach. Connection status unknown.
+- No new SOON-tier person had a concrete hiring, recurring-internship or maintainer-mentoring signal strong enough to recommend today. Do not fill the list with speculative founders.
+
+## 4) COMING SOON
+- **MBZUAI MGRIP — CONFIRMED:** opens 1 Jan 2027, closes 28 Feb; fully funded four-week residency 7 Jun–2 Jul. Start preparing required documents now; check CGPA equivalence and English-medium proof.
+- **VSSC INT 09 — CONFIRMED:** applications 15 Feb–15 Mar 2027 for 1 May–31 Jul slot. B.Tech/B.E. candidates use downloaded form/email route; official portal states online application is only for PG/BS-MS project-work applicants. Check internship instructions for branch/year restrictions: https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp
+- **Amgen Scholars IIIT Hyderabad — CONFIRMED:** application deadline 1 Feb 2027; references due 6 Feb. Eight-week AI/ML research, stipend, on-campus accommodation and travel support. Prepare one-page SOP, transcript, CV, English-medium proof/test and two referees. https://amgenscholars.iiit.ac.in/apply.html
+- **GSoC 2027 — CONFIRMED:** applications 15–30 Mar. Watch only while OSS pause remains.
+
+## 5) CHANGES
+- **NICSI #256:** new official winter intake verified; the Telegram post's ₹25k stipend claim is NOT supported by the official scheme. Official scheme only says paid, amount subject to government policy/competent-authority approval.
+- **BHASHINI #243:** unchanged; official deadline remains 15 Dec 2026, ₹20,000/month, Noida, institutional forwarding mandatory, AI & DS equivalence case-by-case.
+- **VSSC:** official portal confirms INT 09 application window 15 Feb–15 Mar 2027 and clarifies B.Tech/B.E. project-work submission route is downloaded form/email, not the PG online form.
+- No other material status/compensation/eligibility change verified among the tracked shortlist.
+
+## 6) DEADLINES WITHIN 30 DAYS
+- **13 Dec — Intromech #239:** ₹5,000/month, remote, about 10 h/week; listing says years 1–3; verify the application remains open today.
+- **15 Dec — BHASHINI #243:** ₹20,000/month, Noida onsite; institutional sponsorship and AI & DS degree-equivalence gate.
+- **20 Dec — NICSI #256:** paid six-month New Delhi internship; no fixed stipend amount published; Class 12 70% and college NOC for full duration.
+- **24 Dec — Wylth #247:** remote India, 15–20 h/week during term; batch not explicit.
+- **30 Dec — Rishabh iTech #254:** six-month hybrid Mumbai; compensation structure/attendance and 72-hour assessment scope should be clarified.
+- **30 Dec — Cogniverse #238:** 7 months, 30 h/week, ₹10k/month; 3rd/4th year; college workload gate.
+- **31 Dec — SWoC:** existing programme; OSS remains paused.
+- **1 Feb 2027 — Amgen Scholars IIIT Hyderabad:** applicant deadline; referee deadline 6 Feb.
+- **28 Feb 2027 — MBZUAI MGRIP:** close date.
+
+## 7) HIGH-RELEVANCE ACTIVE OPPORTUNITIES
+1. **Taskdesk #253:** best new-ish college-compatible remote role already tracked; 15–20 h/week, US$22–27/hour; confirm Indian local employment/payroll; 2028 batch not explicit.
+2. **Elip AI #242:** 2028 explicitly eligible, ₹75k/month; six months and India-remote-by-exception gate.
+3. **PayPal India R0138921:** 2028 explicitly eligible, Chennai/Bengaluru; full-time/hybrid schedule.
+4. **Wylth #247:** 15–20 h/week during term, India remote; batch/stipend not explicit.
+5. **NICSI #256:** explicit third-year B.Tech AI/Data Science academic eligibility subject to Class 12 cutoff; six-month New Delhi and NOC/relocation gate; fixed stipend not published.
+6. **BHASHINI #243:** ₹20k/month, AI/ML emerging-tech positions; Noida and institutional forwarding/degree-equivalence gate.
+
+## 8) GITHUB RELATIONSHIP / HIRING LEADS
+- No new credible India/2028 GitHub-origin hiring or contributor-to-hire pathway verified today.
+- Taskdesk #253 remains the tracked project-level route; do not repeat unless a meaningful repo contribution or hiring change appears.
+- No speculative GitHub issue comments recommended.
+
+## 9) NEEDS VERIFICATION / SCAM-RISK
+- **NICSI Telegram repost:** the Course Joiner channel described the internship as ₹5,000/month; the official scheme does not confirm that amount. Treat the internship as paid but stipend amount unconfirmed. Official application is through NICSI only; do not use third-party payment or registration services.
+- **I4C Winter Internship:** Telegram/secondary pages report 15 Dec deadline, unpaid, UG years 2–4 and 2–4 months. I did not verify the live application and current cycle on an official MHA/I4C page in this pass; watch only, do not count as confirmed.
+- **Neurosense Labs via SWAYAM Plus:** official IITM-implemented portal lists AI Engineer Intern, 3rd year eligible, remote, 4 months, 40 h/week, unpaid, closes 15 Dec. This is full-time unpaid and not financially/academically recommended. Portal listing: https://swayamplus.education.gov.in/internships/c8d71a81-09b8-427e-9c0c-24639313a7c0
+- **Thuyonx:** official Chennai startup lists eight remote part-time tracks, 20 h/week for 8 months, unpaid; not recommended under current financial constraint. https://www.thuyonx.in/career
+- **Dezinet:** internship requires ₹250 + 18% GST processing fee and only some selected candidates receive stipend; do not pay to apply. https://dezinet.com/opportunities?tab=internship
+- Telegram indexing was partial. Course Joiner, IT Referral Jobs, Freshershunt, CS Algo, Vijay Kushal and Jobs4Fresher surfaced; the other requested channels were not all independently exhaustively indexed. No aggregator-only post is promoted as confirmed without employer/official-source checking.
+
+## 10) TODAY'S ACTION PLAN
+1. **NICSI:** check Class 12 percentage and ask CIT T&P whether it can issue the NOC/forwarding letter covering six months. Before applying, confirm attendance expectation and whether any stipend amount is communicated; do not assume accommodation is provided.
+2. **BHASHINI:** if CIT can sponsor and AI & DS is accepted as equivalent, prepare the application before 15 Dec; no direct inquiries to BHASHINI during selection per notice.
+3. **Intromech:** only submit today if the application is still open and 10 h/week is realistic.
+4. **MBZUAI:** create a document checklist for January; this is the best-funded overseas option, but only proceed if CGPA/English criteria are met and all travel is genuinely covered.
+5. Keep DSA as the primary study priority; no new OSS workload.
+
+## 11) ACCOUNTABILITY
+Yesterday's DSA completion remains unrecorded. Recovery task: one 45-minute session, one independently solved problem, and a five-line mistake review.
+
+## Continuity
+- Added #256 NICSI Winter Internship 2026–27.
+- Updated dashboard's MBZUAI/VSSC/Amgen upcoming dates and corrected NICSI stipend claim to “paid, amount unspecified.”
+- No existing records deleted. Existing #253 Taskdesk and #243 BHASHINI retained.
+- No network ledger changes; no new person met the evidence threshold.
+- Telegram channel access remained partial; report does not claim exhaustive coverage.
+
+---
+
+# Daily Opportunity Dashboard
+
 **Current report:** 12 December 2026
 
 ## 1) NEW PROGRAMS / OSS / RESEARCH
